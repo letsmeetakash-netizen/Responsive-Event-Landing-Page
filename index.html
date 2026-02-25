@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 | Silver Oak University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        body { font-family: 'Space Grotesk', sans-serif; }
+        .neo-shadow { box-shadow: 10px 10px 0px 0px #000; }
+        .neo-shadow-hover:hover { box-shadow: 15px 15px 0px 0px #fbbf24; transform: translate(-4px, -4px); }
+        .marquee { white-space: nowrap; overflow: hidden; position: relative; }
+        .marquee div { display: inline-block; animation: marquee 20s linear infinite; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    </style>
+</head>
+<body class="bg-[#f8f9fa] text-[#1a1a1a] selection:bg-black selection:text-white">
+
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b-2 border-black">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <span class="font-black text-2xl tracking-tighter uppercase italic underline decoration-amber-400">SOU.Tech</span>
+            <div class="flex items-center gap-8">
+                <a href="#register" class="bg-black text-white px-8 py-3 font-bold text-xs uppercase tracking-widest hover:bg-amber-400 hover:text-black transition-all">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-start px-6 pt-32 max-w-7xl mx-auto">
+        <div class="inline-block border-2 border-black px-4 py-1 mb-8 font-bold text-xs uppercase tracking-widest bg-amber-400">
+            Silver Oak University Presents
+        </div>
+        <h1 class="text-[12vw] md:text-[10rem] font-bold leading-[0.8] tracking-tighter mb-12 uppercase italic">
+            TECH<br>NOVA.
+        </h1>
+        <div class="flex flex-col md:flex-row gap-12 items-end w-full">
+            <p class="max-w-md text-xl font-medium leading-relaxed">
+                The annual engineering summit pushing the boundaries of code, robotics, and futuristic architecture.
+            </p>
+            <div class="flex-grow border-t-2 border-black mb-4 hidden md:block"></div>
+            <div class="text-right">
+                <p class="font-black text-5xl italic">2026</p>
+                <p class="font-bold uppercase tracking-widest text-xs opacity-60 italic">Ahmedabad, India</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-black text-white py-6 border-y-2 border-black marquee mt-24">
+        <div class="text-4xl font-black uppercase italic tracking-widest">
+            CODE-A-THON • ROBO-WAR • AI EXPO • TECH SUMMIT • DESIGN SPRINT •&nbsp;
+            CODE-A-THON • ROBO-WAR • AI EXPO • TECH SUMMIT • DESIGN SPRINT •&nbsp;
+        </div>
+    </div>
+
+    <section class="py-32 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20">
+        <div class="bg-white border-2 border-black p-12 neo-shadow-hover transition-all">
+            <h3 class="text-4xl font-black mb-6 uppercase italic">The Hackathon</h3>
+            <p class="text-lg text-slate-600 mb-8">Build real-world software solutions in a 24-hour intense competitive environment hosted at Gota Campus.</p>
+            <div class="flex justify-between items-center border-t-2 border-black pt-6">
+                <span class="font-bold text-sm uppercase italic tracking-widest">Main Hall</span>
+                <i class="fa-solid fa-arrow-right text-2xl"></i>
+            </div>
+        </div>
+        <div class="bg-amber-400 border-2 border-black p-12 neo-shadow-hover transition-all">
+            <h3 class="text-4xl font-black mb-6 uppercase italic">The RoboWar</h3>
+            <p class="text-lg text-black/70 mb-8">Experience mechanical brutality in our custom-built arena for robotic combat championships.</p>
+            <div class="flex justify-between items-center border-t-2 border-black pt-6">
+                <span class="font-bold text-sm uppercase italic tracking-widest">Arena A</span>
+                <i class="fa-solid fa-arrow-right text-2xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="py-32 bg-white border-t-2 border-black">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="mb-20">
+                <h2 class="text-7xl font-black italic tracking-tighter uppercase underline decoration-amber-400">Register.</h2>
+                <p class="font-bold uppercase tracking-widest text-xs mt-4 opacity-40">Complete the application for full event access</p>
+            </div>
+
+            <form class="space-y-12">
+                <div class="border-b-2 border-black py-4 flex flex-col md:flex-row md:items-center gap-4">
+                    <label class="font-black uppercase text-sm tracking-widest w-48">Full Name</label>
+                    <input type="text" placeholder="Enter Name" class="bg-transparent text-2xl font-medium outline-none flex-grow placeholder:opacity-20">
+                </div>
+                <div class="border-b-2 border-black py-4 flex flex-col md:flex-row md:items-center gap-4">
+                    <label class="font-black uppercase text-sm tracking-widest w-48">Enrollment</label>
+                    <input type="text" placeholder="SOU-24-XXX" class="bg-transparent text-2xl font-medium outline-none flex-grow placeholder:opacity-20">
+                </div>
+                <div class="border-b-2 border-black py-4 flex flex-col md:flex-row md:items-center gap-4">
+                    <label class="font-black uppercase text-sm tracking-widest w-48">Department</label>
+                    <select class="bg-transparent text-2xl font-medium outline-none flex-grow cursor-pointer italic">
+                        <option>Computer Engineering</option>
+                        <option>Mechanical</option>
+                        <option>Civil</option>
+                    </select>
+                </div>
+                
+                <button type="button" class="w-full bg-black text-white py-10 text-4xl font-black uppercase italic tracking-tighter hover:bg-amber-400 hover:text-black transition-colors neo-shadow">
+                    Submit Application
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t-2 border-black text-center">
+        <h4 class="text-5xl font-black italic tracking-tighter mb-8">SILVER OAK UNIVERSITY</h4>
+        <div class="flex justify-center gap-12 font-bold uppercase text-xs tracking-[0.3em]">
+            <a href="#" class="hover:underline">Instagram</a>
+            <a href="#" class="hover:underline">LinkedIn</a>
+            <a href="#" class="hover:underline">Twitter</a>
+        </div>
+        <p class="mt-12 text-[10px] font-bold opacity-30 uppercase tracking-[0.5em]">© 2026 CE Dept // All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
